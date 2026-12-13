@@ -5,8 +5,8 @@ on:
   schedule:
     # GitHub scheduled jobs use UTC. Beijing time is UTC+8.
     # 09:10 and 21:10 Beijing time, with the second run as a retry.
-    - cron: "10 1 * * *"
-    - cron: "10 13 * * *"
+    - cron: "30 3 * * *"
+    - cron: "30 15 * * *"
 
 permissions:
   contents: read
